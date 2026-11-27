@@ -1,4 +1,4 @@
-Griaß eich! 🐄 This solution to the [GenDev Challenge 2024](https://github.com/check24-scholarships/check24-best-combination-challenge) employs ✨Mixed Integer Programming.✨
+This solution to the [GenDev Challenge 2024](https://github.com/check24-scholarships/check24-best-combination-challenge) employs ✨Mixed Integer Programming.✨
 
 ### 🚀 Live Demo
 Demo: [https://streaming-package-comperator.vercel.app/](https://streaming-package-comperator.vercel.app/)  
